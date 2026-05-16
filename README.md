@@ -10,7 +10,7 @@ Developed with support from the National Endowment for the Humanities Office of 
 
 The map below highlights a selection of Curatescape projects in the United States. It is not exhaustive, but it suggests the geographic spread of the work.
 
-![Selected Curatescape projects in the United States](./assets/curatescape-projects-map.svg)
+![Selected Curatescape projects in the United States](./assets/curatescape-projects-map.png)
 
 - [Cleveland Historical](https://curatescape.org/projects/cleveland-historical/) in Cleveland, Ohio
 - [Project Des Moines](https://curatescape.org/projects/project-des-moines/) in Des Moines, Iowa
