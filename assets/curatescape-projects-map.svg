@@ -1,0 +1,54 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Selected Curatescape projects in the United States</title>
+  <desc id="desc">A stylized map highlighting selected Curatescape projects across the United States.</desc>
+  <rect width="1200" height="760" fill="#f7f3ea"/>
+  <text x="70" y="90" font-family="Georgia, serif" font-size="38" fill="#17324d">Selected Curatescape Projects</text>
+  <text x="70" y="128" font-family="Arial, sans-serif" font-size="20" fill="#4a5e6d">A sample of public history and place-based humanities projects using Curatescape</text>
+
+  <path d="M122 212
+           L190 190 L260 176 L336 177 L408 192 L474 185 L555 204 L626 212 L700 231 L760 258
+           L818 285 L878 333 L918 398 L941 455 L904 505 L842 533 L754 553 L645 569 L545 571
+           L460 548 L390 525 L335 488 L276 472 L215 429 L178 382 L143 329 L130 273 Z"
+        fill="#d9e4cf" stroke="#6f7f66" stroke-width="4"/>
+
+  <path d="M909 519 L963 548 L1017 598" fill="none" stroke="#6f7f66" stroke-width="4"/>
+  <path d="M238 514 L205 570 L212 621" fill="none" stroke="#6f7f66" stroke-width="4"/>
+
+  <g font-family="Arial, sans-serif" font-size="16" fill="#17324d" stroke="#17324d" stroke-width="2">
+    <circle cx="326" cy="332" r="9" fill="#c84c2f"/>
+    <line x1="338" y1="326" x2="445" y2="286"/>
+    <text x="455" y="290" stroke="none">Intermountain Histories</text>
+
+    <circle cx="520" cy="342" r="9" fill="#c84c2f"/>
+    <line x1="532" y1="337" x2="635" y2="312"/>
+    <text x="645" y="316" stroke="none">Project Des Moines</text>
+
+    <circle cx="566" cy="294" r="9" fill="#c84c2f"/>
+    <line x1="578" y1="292" x2="660" y2="252"/>
+    <text x="670" y="256" stroke="none">Milwaukee Bronzeville Histories</text>
+
+    <circle cx="612" cy="358" r="9" fill="#c84c2f"/>
+    <line x1="624" y1="356" x2="757" y2="342"/>
+    <text x="767" y="346" stroke="none">Cleveland Historical</text>
+
+    <circle cx="642" cy="397" r="9" fill="#c84c2f"/>
+    <line x1="654" y1="396" x2="748" y2="416"/>
+    <text x="758" y="421" stroke="none">Tour the Historic Bluegrass</text>
+
+    <circle cx="783" cy="387" r="9" fill="#c84c2f"/>
+    <line x1="795" y1="384" x2="914" y2="358"/>
+    <text x="924" y="363" stroke="none">DC Historic Sites</text>
+
+    <circle cx="768" cy="448" r="9" fill="#c84c2f"/>
+    <line x1="780" y1="449" x2="917" y2="470"/>
+    <text x="927" y="475" stroke="none">Charleston Histories</text>
+
+    <circle cx="736" cy="532" r="9" fill="#c84c2f"/>
+    <line x1="748" y1="533" x2="892" y2="574"/>
+    <text x="902" y="579" stroke="none">Explore Historic Titusville</text>
+  </g>
+
+  <rect x="70" y="620" width="1060" height="78" rx="10" fill="#fffaf0" stroke="#cbbda8"/>
+  <text x="94" y="655" font-family="Arial, sans-serif" font-size="18" fill="#4a5e6d">Map shows selected projects from the Curatescape directory rather than a complete census of all deployments.</text>
+  <text x="94" y="684" font-family="Arial, sans-serif" font-size="18" fill="#4a5e6d">Locations are approximate and intended for public-facing overview.</text>
+</svg>
